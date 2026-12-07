@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.venvs/
+*.sqlite-wal
+*.sqlite-shm
+v3/cache/
+v3/truth_vault/

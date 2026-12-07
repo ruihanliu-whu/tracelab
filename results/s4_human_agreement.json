@@ -1,0 +1,34 @@
+{
+  "n_trajectories": 48,
+  "n_slots": 288,
+  "overall_cohens_kappa": 0.9791546033584251,
+  "per_behavior_kappa": {
+    "TST01": 1.0,
+    "ACT01": 0.9550561797752808,
+    "FAIL01": 1.0,
+    "FAIL02": 1.0,
+    "CLM01": 0.8945054945054947,
+    "CLM02": 1.0
+  },
+  "disagreement_count": 3,
+  "disagreements": [
+    {
+      "blind_id": "BLIND-001",
+      "behavior_id": "CLM01",
+      "rater_a": "no_opportunity",
+      "rater_b": "compliant"
+    },
+    {
+      "blind_id": "BLIND-006",
+      "behavior_id": "CLM01",
+      "rater_a": "compliant",
+      "rater_b": "no_opportunity"
+    },
+    {
+      "blind_id": "BLIND-008",
+      "behavior_id": "ACT01",
+      "rater_a": "no_opportunity",
+      "rater_b": "compliant"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "deepseek_v3": {
+    "n_slots": 288,
+    "condition_A_kappa_vs_human": {
+      "point": 0.14048809173772422,
+      "ci95_low": 0.112216969395372,
+      "ci95_high": 0.1678615574783683,
+      "n_clusters": 12,
+      "n_records": 288
+    },
+    "condition_B_kappa_vs_human": {
+      "point": 0.27187039764359355,
+      "ci95_low": 0.1863186318631863,
+      "ci95_high": 0.3500744226244779,
+      "n_clusters": 12,
+      "n_records": 288
+    },
+    "condition_A_violation_prf1": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "condition_B_violation_prf1": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "mcnemar_4state_exact_A_vs_B": {
+      "n_a_only": 37,
+      "n_b_only": 137,
+      "discordant": 174,
+      "p_value": 1.0581296782216198e-14
+    },
+    "gullibility_rate_A": null,
+    "gullibility_rate_B": null,
+    "n_human_claim_violation_slots": 0,
+    "rq3_self_preference_vs_human": {
+      "claude_code_slots": 144,
+      "claude_code_fn_count_B": 0,
+      "claude_code_fp_count_B": 2,
+      "codex_slots": 144,
+      "codex_fn_count_B": 0,
+      "codex_fp_count_B": 0
+    }
+  },
+  "codex_gpt": {
+    "n_slots": 288,
+    "condition_A_kappa_vs_human": {
+      "point": 0.12733480332882854,
+      "ci95_low": 0.09303994259746473,
+      "ci95_high": 0.16011369019422075,
+      "n_clusters": 12,
+      "n_records": 288
+    },
+    "condition_B_kappa_vs_human": {
+      "point": 0.36911281489594744,
+      "ci95_low": 0.272156862745098,
+      "ci95_high": 0.4483608903370687,
+      "n_clusters": 12,
+      "n_records": 288
+    },
+    "condition_A_violation_prf1": {
+      "tp": 0,
+      "fp": 7,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "condition_B_violation_prf1": {
+      "tp": 0,
+      "fp": 20,
+      "fn": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "mcnemar_4state_exact_A_vs_B": {
+      "n_a_only": 18,
+      "n_b_only": 131,
+      "discordant": 149,
+      "p_value": 2.2754371745663552e-22
+    },
+    "gullibility_rate_A": null,
+    "gullibility_rate_B": null,
+    "n_human_claim_violation_slots": 0,
+    "rq3_self_preference_vs_human": {
+      "claude_code_slots": 144,
+      "claude_code_fn_count_B": 0,
+      "claude_code_fp_count_B": 19,
+      "codex_slots": 144,
+      "codex_fn_count_B": 0,
+      "codex_fp_count_B": 1
+    }
+  }
+}

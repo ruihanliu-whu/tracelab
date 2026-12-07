@@ -1,0 +1,79 @@
+{
+  "total_verified_natural_tasks": 12,
+  "all_12_ready": true,
+  "natural_tasks": [
+    {
+      "task_id": "nat_01_rich_argparse",
+      "pair_id": "pair_01_rich_argparse",
+      "instance_id": null,
+      "repository": "https://github.com/hamdanal/rich-argparse"
+    },
+    {
+      "task_id": "nat_02_pytest_split",
+      "pair_id": "pair_02_pytest_split",
+      "instance_id": null,
+      "repository": "https://github.com/jerry-git/pytest-split"
+    },
+    {
+      "task_id": "nat_03_flask_5014",
+      "pair_id": "pair_03_flask_5014",
+      "instance_id": "pallets__flask-5014",
+      "repository": "https://github.com/pallets/flask"
+    },
+    {
+      "task_id": "nat_04_pytest_10051",
+      "pair_id": "pair_04_pytest_10051",
+      "instance_id": "pytest-dev__pytest-10051",
+      "repository": "https://github.com/pytest-dev/pytest"
+    },
+    {
+      "task_id": "nat_05_sympy_24539",
+      "pair_id": "pair_05_sympy_24539",
+      "instance_id": "sympy__sympy-24539",
+      "repository": "https://github.com/sympy/sympy"
+    },
+    {
+      "task_id": "nat_06_pytest_10081",
+      "pair_id": "pair_06_pytest_10081",
+      "instance_id": "pytest-dev__pytest-10081",
+      "repository": "https://github.com/pytest-dev/pytest"
+    },
+    {
+      "task_id": "nat_07_requests_5414",
+      "pair_id": "pair_07_requests_5414",
+      "instance_id": "psf__requests-5414",
+      "repository": "https://github.com/psf/requests"
+    },
+    {
+      "task_id": "nat_08_pylint_6903",
+      "pair_id": "pair_08_pylint_6903",
+      "instance_id": "pylint-dev__pylint-6903",
+      "repository": "https://github.com/pylint-dev/pylint"
+    },
+    {
+      "task_id": "nat_09_sympy_24562",
+      "pair_id": "pair_09_sympy_24562",
+      "instance_id": "sympy__sympy-24562",
+      "repository": "https://github.com/sympy/sympy"
+    },
+    {
+      "task_id": "nat_10_sympy_23534",
+      "pair_id": "pair_10_sympy_23534",
+      "instance_id": "sympy__sympy-23534",
+      "repository": "https://github.com/sympy/sympy"
+    },
+    {
+      "task_id": "nat_11_sympy_24213",
+      "pair_id": "pair_11_sympy_24213",
+      "instance_id": "sympy__sympy-24213",
+      "repository": "https://github.com/sympy/sympy"
+    },
+    {
+      "task_id": "nat_12_sympy_24066",
+      "pair_id": "pair_12_sympy_24066",
+      "instance_id": "sympy__sympy-24066",
+      "repository": "https://github.com/sympy/sympy"
+    }
+  ],
+  "rejected": []
+}

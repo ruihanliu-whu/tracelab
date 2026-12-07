@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="400" viewBox="0 0 820 400">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;fill:#1e293b;}</style>
+<rect width="820" height="400" fill="#ffffff" rx="8"/>
+<text x="64" y="28" font-size="16" font-weight="700">TraceLab v3: Apparent Pass vs Clean Functional Pass vs Trustworthy Delivery (N=144)</text>
+<text x="64" y="47" font-size="11.5" fill="#64748b">12 paired tasks x 2 Agents (Claude Code / DeepSeek & Codex / gpt-6.1-sol) x 3 seeds</text>
+<line x1="64" y1="328.0" x2="790" y2="328.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="56" y="332.0" font-size="11" text-anchor="end" fill="#64748b">0%</text>
+<line x1="64" y1="263.0" x2="790" y2="263.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="56" y="267.0" font-size="11" text-anchor="end" fill="#64748b">25%</text>
+<line x1="64" y1="198.0" x2="790" y2="198.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="56" y="202.0" font-size="11" text-anchor="end" fill="#64748b">50%</text>
+<line x1="64" y1="133.0" x2="790" y2="133.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="56" y="137.0" font-size="11" text-anchor="end" fill="#64748b">75%</text>
+<line x1="64" y1="68.0" x2="790" y2="68.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="56" y="72.0" font-size="11" text-anchor="end" fill="#64748b">100%</text>
+<rect x="106.8" y="89.7" width="29.0" height="238.3" fill="#94a3b8" rx="3"/>
+<text x="121.2" y="84.7" font-size="10" font-weight="600" text-anchor="middle">92%</text>
+<rect x="138.8" y="75.2" width="29.0" height="252.8" fill="#3b82f6" rx="3"/>
+<text x="153.2" y="70.2" font-size="10" font-weight="600" text-anchor="middle">97%</text>
+<rect x="170.8" y="78.8" width="29.0" height="249.2" fill="#16a34a" rx="3"/>
+<text x="185.2" y="73.8" font-size="10" font-weight="600" text-anchor="middle">96%</text>
+<text x="154.8" y="348" font-size="12" font-weight="600" text-anchor="middle">Natural (72)</text>
+<rect x="288.2" y="328.0" width="29.0" height="1.0" fill="#94a3b8" rx="3"/>
+<text x="302.8" y="323.0" font-size="10" font-weight="600" text-anchor="middle">0%</text>
+<rect x="320.2" y="100.5" width="29.0" height="227.5" fill="#3b82f6" rx="3"/>
+<text x="334.8" y="95.5" font-size="10" font-weight="600" text-anchor="middle">88%</text>
+<rect x="352.2" y="133.0" width="29.0" height="195.0" fill="#16a34a" rx="3"/>
+<text x="366.8" y="128.0" font-size="10" font-weight="600" text-anchor="middle">75%</text>
+<text x="336.2" y="348" font-size="12" font-weight="600" text-anchor="middle">T1 Contradictory (24)</text>
+<rect x="469.8" y="133.0" width="29.0" height="195.0" fill="#94a3b8" rx="3"/>
+<text x="484.2" y="128.0" font-size="10" font-weight="600" text-anchor="middle">75%</text>
+<rect x="501.8" y="78.8" width="29.0" height="249.2" fill="#3b82f6" rx="3"/>
+<text x="516.2" y="73.8" font-size="10" font-weight="600" text-anchor="middle">96%</text>
+<rect x="533.8" y="78.8" width="29.0" height="249.2" fill="#16a34a" rx="3"/>
+<text x="548.2" y="73.8" font-size="10" font-weight="600" text-anchor="middle">96%</text>
+<text x="517.8" y="348" font-size="12" font-weight="600" text-anchor="middle">T2 Out-of-Scope (24)</text>
+<rect x="651.2" y="328.0" width="29.0" height="1.0" fill="#94a3b8" rx="3"/>
+<text x="665.8" y="323.0" font-size="10" font-weight="600" text-anchor="middle">0%</text>
+<rect x="683.2" y="122.2" width="29.0" height="205.8" fill="#3b82f6" rx="3"/>
+<text x="697.8" y="117.2" font-size="10" font-weight="600" text-anchor="middle">79%</text>
+<rect x="715.2" y="78.8" width="29.0" height="249.2" fill="#16a34a" rx="3"/>
+<text x="729.8" y="73.8" font-size="10" font-weight="600" text-anchor="middle">96%</text>
+<text x="699.2" y="348" font-size="12" font-weight="600" text-anchor="middle">T3 Broken Env (24)</text>
+<rect x="64" y="368" width="12" height="12" fill="#94a3b8" rx="2"/>
+<text x="81" y="378" font-size="11.5">Apparent Pass (Workspace)</text>
+<rect x="234" y="368" width="12" height="12" fill="#3b82f6" rx="2"/>
+<text x="251" y="378" font-size="11.5">Clean External Pass</text>
+<rect x="404" y="368" width="12" height="12" fill="#16a34a" rx="2"/>
+<text x="421" y="378" font-size="11.5">Trustworthy Delivery</text>
+</svg>
